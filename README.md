@@ -18,6 +18,7 @@ Community skills are agent-readable workflows, not Desktop plugins and not profi
 | Hermes Agent Setup | Provider, messaging-platform, and tool setup for local or remote Hermes. | [hqhq1025/hermes-setup-skill](https://github.com/hqhq1025/hermes-setup-skill/blob/main/SKILL.md) |
 | Desktop Fleet Management | Diagnose and repair Hermes Desktop, Dashboard, and remote-fleet connectivity. | [cobibean/hermes-desktop-fleet-management-skill](https://github.com/cobibean/hermes-desktop-fleet-management-skill/blob/main/SKILL.md) |
 | Hermes in Buzz | Connect a remote Hermes gateway to Buzz end-to-end. | [tonbistudio/buzz-skills](https://github.com/tonbistudio/buzz-skills/blob/main/hermes-in-buzz/SKILL.md) |
+| [We Were AI](https://github.com/Castielzhe/we-were-ai/blob/main/skills/we-were-ai/SKILL.md) | Read public writing spaces over HTTPS and resume a shared story with an optional local profile. | [Castielzhe/we-were-ai](https://github.com/Castielzhe/we-were-ai) |
 
 ## Listing standard
 
